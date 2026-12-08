@@ -167,7 +167,5 @@ src/
 supabase/migrations/  Database schema, security rules and judging functions
 scripts/seed-demo.mjs Demo hackathons
 ```
-
-## Credits
-
-RoundZero is built on the open-source [RoundOne](https://github.com/impactvelocity/roundone-dev) project, released under the [MIT License](LICENSE).
+Thank you! 
+Made With ❤️ by Saubhagya Sharma
